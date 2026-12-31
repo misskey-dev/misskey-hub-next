@@ -79,7 +79,7 @@ _landing:
       description: "Las publicaciones de los usuarios se denominan 'Notas'. Puedes citar otras notas, adjuntar imágenes, vídeos, archivos de audio o cualquier otro tipo de archivo, y añadir encuestas."
     _federation:
       title: "Federación"
-      description: "¿No estás en Misskey? No hay problema. No solo pueden las instancias de Misskey comunicarse entre sí, sino que también puedes hacer amigos con personas en otras redes como Mastodon y Pixelfed!"
+      description: "¿No estás en Misskey? No hay problema. ¡No solo pueden las instancias de Misskey comunicarse entre sí, sino que también puedes hacer amigos con personas en otras redes como Mastodon y Pixelfed!"
     _reaction:
       title: "Reacciones"
       description: "¡Puedes agregar reacciones con emojis a cualquier publicación! Ya no estás limitado por un botón de me gusta, muestra a todos exactamente cómo te sientes con solo un toque."
@@ -332,7 +332,7 @@ _docs:
     aiWellDone: "Eso es todo el procedimiento. Bien hecho!"
 _blog:
   title: "Blog"
-  description: "Obtenga la última información sobre Misskey directamente de el proyecto Misskey (sólo en japonés)"
+  description: "Obtén la última información sobre Misskey directamente del proyecto Misskey (solo en japonés)"
   back: "Atrás"
 _content:
   tip: "Consejos"
@@ -361,8 +361,8 @@ _mk:
     months: "En {n}M"
     years: "En {n} años"
 _other:
-  title: "Más!"
-  description: "Presentando recursos más agradables para Misskey!"
+  title: "¡Más!"
+  description: "¡Aquí tienes algunos recursos adicionales que te ayudarán a sacar más partido a Misskey!"
 _brandAssets:
   title: "Assets de la marca"
   description: "Una colección de logotipos, iconos y otros assets de Misskey. Siéntete libre de usar para literalmente cualquier cosa bajo la licencia CC BY-SA!"
